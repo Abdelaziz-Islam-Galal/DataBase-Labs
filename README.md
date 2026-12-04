@@ -16,3 +16,7 @@ Labs for the Database Course; 7th Semester, Computer Communication Engineering i
 ## Lab 7
 - [Lab 7](./Lab7/Lab7.pdf)
 - [implementation](./Lab7/lab7.sql)
+
+## Lab 8
+- [Lab 8](./Lab8/Lab8.pdf)
+- [implementation](./Lab8/lab8.sql)
